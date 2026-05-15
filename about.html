@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Order Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <style>
+    body {
+      font-family: Arial;
+      /* padding: 10px; */
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      /* font-family: "Supermercado One", sans-serif; */
+    }
+
+    #navbar {
+      position: sticky;
+      top: 0;
+      left: 0;
+      z-index: 100;
+      padding: .2rem 2rem;
+      box-shadow: 5px 5px 20px rgba(0, 0, 0, .5);
+      background: #7f1635;
+    }
+
+    .navbar .navbar-brand {
+      font-size: 25px;
+      font-weight: 800;
+      color: #fff0f5 !important;
+    }
+
+    #navbarSupportedContent {
+      color: white;
+      border-bottom: 2px solid transparent;
+      display: flex;
+      gap: 10px;
+    }
+
+    #navbarSupportedContent a:hover {
+      /* border-bottom: 2px solid #fff0f5 ; */
+      text-shadow: 1px 1px 5px #ffffff;
+    }
+
+    .container {
+      display: flex;
+      gap: 30px;
+      /* margin-left: 35%; */
+      justify-content: center;
+      align-items: center;
+    }
+
+    .left img {
+      width: 300px;
+      height: 400px;
+      border: 2px solid black;
+    }
+
+    .right {
+      max-width: 300px;
+    }
+
+    input {
+      width: 50px;
+      text-align: center;
+    }
+
+    button {
+      padding: 5px 10px;
+      background: #e62d6a;
+      color: white;
+      border: none;
+      margin-top: 10px;
+      cursor: pointer;
+      border-radius: 7px;
+    }
+
+    button:hover {
+      background: #ff5f94;
+      color: black;
+    }
+
+    .pay {
+      padding: 10px 85px;
+      border-radius: 10px;
+      color: aliceblue;
+      font-size: 15px;
+      background-color: #e62d6a;
+      border: 1px solid gray;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    .pay:hover {
+      background: #ff5f94;
+      color: black;
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark" id="navbar">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Brand Dress</a>
+      </button>
+      <div id="navbarSupportedContent">
+        <div><a class="nav-link" href="index.html">Home</a></div>
+        <div><a class="nav-link" href="#about">About</a></div>
+        <div><a class="nav-link" href="product.html">Products</a></div>
+        <div><a class="nav-link" href="#contact">Contact</a></div>
+      </div>
+  </nav>
+
+  <center>
+    <h2 style="font-size: 30px;">Order Details</h2>
+  </center>
+<hr>
+  <div class="container">
+
+    <div class="left">
+      <img id="img">
+    </div>
+
+    <div class="right">
+      <h3 id="name"></h3>
+      <p>Price: ₹<span id="price"></span></p>
+
+      <p>
+        Quantity:
+        <button onclick="changeQty(-1)">-</button>
+        <input type="text" id="qty" value="1" readonly>
+        <button onclick="changeQty(1)">+</button>
+      </p>
+
+      <p>Total: ₹<span id="total"></span></p>
+
+      <a href="payment.html"><button onclick="pay()" class="pay">Pay</button></a>
+    </div>
+
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+
+    const img = params.get("img");
+    const name = params.get("name");
+    const price = parseInt(params.get("price"));
+
+    document.getElementById("img").src = img;
+    document.getElementById("name").innerText = name;
+    document.getElementById("price").innerText = price;
+
+    let qty = 1;
+
+    function changeQty(value) {
+      qty += value;
+      if (qty < 1) qty = 1;
+
+      document.getElementById("qty").value = qty;
+      updateTotal();
+    }
+
+    function updateTotal() {
+      document.getElementById("total").innerText = qty * price;
+    }
+    
+    updateTotal();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+
+</html>

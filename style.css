@@ -1,0 +1,418 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: "Supermercado One", sans-serif; */
+}
+#navbar{
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    padding: .2rem 2rem;
+    box-shadow: 5px 5px 20px rgba(0,0,0,.5);
+    background: #7f1635;
+}
+
+.navbar .navbar-brand{
+    font-size: 25px;
+    font-weight: 800;
+    color: #fff0f5 !important;
+}
+#navbarSupportedContent {
+    color: white;
+    border-bottom: 2px solid transparent;
+    display: flex;
+    gap: 10px;
+}
+#navbarSupportedContent a:hover{
+    /* border-bottom: 2px solid #fff0f5 ; */
+    text-shadow: 1px 1px 5px  #ffffff;
+}
+
+section{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* #home{ */
+    /* background: linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.3)),url(home\ img.jpg); */
+    /* background-size: cover; */
+    /* background-position: center; */
+    /* flex-direction: column; */
+/* } */
+
+.one{
+    display: flex;
+    width: 85vw;
+    height: 85vh;
+    border: 1px solid black;
+    background-color: #fff0f5;
+}
+.letter{
+    /* background-color: #64b478; */
+    width: 41vw;
+    height: 45vh;
+    margin-top: 105px;
+    margin-left: 45px;
+    /* display: flex; */
+    /* justify-content: left; */
+    text-align: left;
+    
+}
+.our{
+    font-size: 25px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 300;
+}
+.latest{
+    font-size: 50px;
+    font-family:'Times New Roman', Times, serif;
+    font-weight: 500;
+}
+.shop{
+    font-size: 25px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 300;
+}
+.img{
+    background:url(Suriya\ one.jpg);
+    width: 45vw;
+    height: 85vh;
+    background-color: #7f1635;
+    background-size: cover;
+    background-position: center;
+    flex-direction: column;
+}
+.img img{
+    width: 100%;
+    height: 100%;
+}
+.container{
+    overflow: hidden;
+    width: 50%;
+    height: 80px;
+    border-radius: 8px;
+    background-color: #b43660;
+    padding: 7px 0;
+    box-shadow: 2px 2px  4px rgba(0,0,0,0.15);
+    margin-top: 10px
+}
+.wrapper{
+    /* height: 80px; */
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 12rem;
+    gap: 2rem;
+    width: max-content;
+    animation: animate 10s linear infinite;
+}
+
+.wrapper img{
+    width: 60%;
+    height: 66px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.2s ease-in-out;
+    /* margin-top: -10px; */
+}
+
+@keyframes animate{
+    to{
+        transform: translateX(calc(-5 * (12rem + 2rem)));
+    }
+}
+.wrapper:hover{
+    animation-play-state: paused;
+    cursor: pointer;
+}
+.wrapper img:hover{
+    transform: scale(1.1);
+}
+#About{
+    width: 100%;
+    min-height: 100vh;
+    background: #7f1635;
+}
+/* .containers{
+    width: 2510px;
+    height: 400px;
+    background-color: #7f1635;
+} */
+/* #sample{
+    width: 100%;
+    min-height: 60vh;
+    background-color: blue !important;
+} */
+#kavi{
+    overflow: hidden;
+    width: 100%;
+    /* min-height: 70vh; */
+    position: relative;
+    background-color: gray;
+ }
+ #kavi h2{
+    text-align: center;
+    font-family:cursive;
+    font-weight: 400;
+    font-size: 30px;
+    color: #fff0f5;
+ }
+ hr{
+    color: black;
+    font-size: 500px;
+ }
+.con-one{
+    display: flex;
+    flex-wrap: wrap;
+    /* grid-template-columns: 4fr 1fr;
+    grid-template-rows: auto auto; */
+    gap: 15px;
+    max-width: 100%;
+    margin: auto;
+    padding: 15px;
+    /* border: 5px solid black; */
+    /* position: absolute; */
+}
+.prev, .next{
+            cursor: pointer;
+            position: absolute;
+            top: 50%;
+            width: auto;
+            padding: 16px;
+            margin-top: -22px;
+            color: white;
+            font-weight: bold;
+            font-size: 18px;
+            transition: 0.6s ease;
+            border-radius: 0 3px 3px 0;
+            user-select: none;
+            animation: slideshow-container 25s infinite;
+        }
+        .next{
+            right: 0;
+            border-radius: 3px 0 0 3px;
+        }
+        .prev:hover, .next:hover{
+            background-color: rgba(0,0,0,0.8);
+        }
+.c-one{
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    transition: 1s;
+    /* background: #fff0f5; */
+}
+.c-one div{
+    aspect-ratio: 1/1;
+    background: gray;
+    border-radius: 10px;
+}
+.c-one button{
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 10px;
+}
+.c-one button:hover{
+    box-shadow:  7px 7px 10px black;
+    border: 1.5px solid white;
+}
+.c-one img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+.c-onee{
+    flex: 1;
+    border-radius: 10px;
+    border: 2px solid rgba(0, 0, 0, 0.598);
+    /* background: #f60857; */
+    /* min-height: 300px; */
+}
+.formal{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+    display: block;
+}
+.forone{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    border-radius: 10px;
+    /* display: none; */
+}
+.party{
+    width: 100%;
+    height: 100%;
+    display: none;
+    overflow: hidden;
+    position: relative;
+}
+.shirtANDpant{
+    width: 100%;
+    height: 100%;
+    display: none;
+    overflow: hidden;
+    position: relative;
+}
+.korean{
+    width: 100%;
+    height: 100%;
+    display: none;
+    overflow: hidden;
+    position: relative;
+}
+.trend{
+    width: 100%;
+    height: 100%;
+    display: none;
+    overflow: hidden;
+    position: relative;
+}
+.combo{
+    width: 100%;
+    height: 100%;
+    display: none;
+    overflow: hidden;
+    position: relative;
+}
+
+.baggy{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+    display: block;
+}
+/* .forone{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+} */
+.chinos{
+    width: 100%;
+    height: 100%;
+    display: none;
+    overflow: hidden;
+    position: relative;
+}
+.gurka{
+    width: 100%;
+    height: 100%;
+    display: none;
+    overflow: hidden;
+    position: relative;
+}
+.jogger{
+    width: 100%;
+    height: 100%;
+    display: none;
+    overflow: hidden;
+    position: relative;
+}
+.patch{
+    width: 100%;
+    height: 100%;
+    display: none;
+    overflow: hidden;
+    position: relative;
+}
+.track{
+    width: 100%;
+    height: 100%;
+    display: none;
+    overflow: hidden;
+    position: relative;
+}
+
+.t-shirt{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+    display: block;
+}
+/* .forone{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+} */
+.chain{
+    width: 100%;
+    height: 100%;
+    display: none;
+    overflow: hidden;
+    position: relative;
+}
+.ring{
+    width: 100%;
+    height: 100%;
+    display: none;
+    overflow: hidden;
+    position: relative;
+}
+.glass{
+    width: 100%;
+    height: 100%;
+    display: none;
+    overflow: hidden;
+    position: relative;
+}
+.watch{
+    width: 100%;
+    height: 100%;
+    display: none;
+    overflow: hidden;
+    position: relative;
+}
+.shoes{
+    width: 100%;
+    height: 100%;
+    display: none;
+    overflow: hidden;
+    position: relative;
+}
+.CARD{
+    width: 100%;
+    min-height: 40vh;
+    background-color: #ffffff !important;
+    margin-top: -100px;
+}
+#about{
+    width: 100%;
+    min-height: 100vh;
+    background-color: #b43660 !important;
+}
+.box{
+    width: 100%;
+    height: 400px;
+    /* background-color: aqua; */
+    margin-top: 33px;
+}
+.map{
+    /* border-top-left-radius: 20px; */
+    border-radius: 20px;
+    width: 100%;
+    height: 60%;
+}
+
+.tenB{
+    font-size: 14px;
+    font-weight: 600;
+}
+
+footer{
+    width: 100%;
+    height: 30px;
+    background-color: gray;
+    margin-top: -30px;
+    text-align: center;
+    color: antiquewhite;
+    padding: 3px;
+}

@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Products</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <style>
+    body {
+      font-family: Arial;
+      padding: 10px;
+      background-color: #7f1635;
+    }
+
+    * {
+      margin: 0;
+      /* padding: 0; */
+      box-sizing: border-box;
+      /* font-family: "Supermercado One", sans-serif; */
+    }
+
+    #navbar {
+      position: sticky;
+      top: 0;
+      left: 0;
+      z-index: 100;
+      padding: .2rem 2rem;
+      box-shadow: 5px 5px 20px rgba(0, 0, 0, .5);
+      background: #7f1635;
+    }
+
+    .navbar .navbar-brand {
+      font-size: 25px;
+      font-weight: 800;
+      color: #fff0f5 !important;
+    }
+
+    #navbarSupportedContent {
+      color: white;
+      border-bottom: 2px solid transparent;
+      display: flex;
+      gap: 10px;
+    }
+
+    #navbarSupportedContent a:hover {
+      /* border-bottom: 2px solid #fff0f5 ; */
+      text-shadow: 1px 1px 5px #ffffff;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    .container {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, 210px);
+      gap: 15px;
+      justify-content: center;
+    }
+
+    .card {
+      width: 200px;
+      height: 300px;
+      border: none;
+      border-radius: 15px;
+      padding: 10px;
+      text-align: center;
+      background-color: aliceblue;
+    }
+    .card:hover{
+      box-shadow: 5px 5px 10px black;
+    }
+
+    .card img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+    }
+
+    .price {
+      /* margin: 5px 0; */
+      font-weight: bold;
+    }
+
+    button {
+    width: 80%;
+    height: 30px;
+      background: blue;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 10px;
+    }
+
+    button:hover {
+      background: darkblue;
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark" id="navbar">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Brand Dress</a>
+      </button>
+      <div id="navbarSupportedContent">
+        <div><a class="nav-link" href="index.html">Home</a></div>
+        <div><a class="nav-link" href="#about">About</a></div>
+        <div><a class="nav-link" href="product.html">Products</a></div>
+        <div><a class="nav-link" href="#contact">Contact</a></div>
+      </div>
+  </nav>
+
+  <h1>PRODUCTS</h1>
+
+  <div class="container">
+
+    <!-- Product 1 -->
+    <div class="card">
+      <img src="formal/formal one.jpg" alt="">
+      <p>Glass</p>
+      <div class="price">₹500</div>
+      <a href="about.html?img=formal/formal one.jpg&name=Glass&price=500">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="card">
+      <img src="baggy/baggy one.jpg" alt="">
+      <p>Baggy Jeans</p>
+      <div class="price">₹700</div>
+      <a href="about.html?img=baggy/baggy one.jpg&name=Baggy Jeans&price=700">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="card">
+      <img src="party/party one.jpg" alt="">
+      <p>party shirt</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=party/party one.jpg&name=party shirt &price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="card">
+      <img src="shoes/shoes one.jpg" alt="">
+      <p>Shoes</p>
+      <div class="price">₹600</div>
+      <a href="about.html?img=shoes/shoes one.jpg&name=Shoes&price=600">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="card">
+      <img src="trend shirt/trend shirt one.jpg" alt="">
+      <p>Trend Shirt</p>
+      <div class="price">₹550</div>
+      <a href="about.html?img=trend shirt/trend shirt one.jpg&name=Trend Shirt&price=550">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="card">
+      <img src="watch/watch one.jpg" alt="">
+      <p>Watch</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=watch/watch one.jpg&name=Watch&price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 7 -->
+    <div class="card">
+      <img src="glass/glass one.jpg" alt="">
+      <p>Glass</p>
+      <div class="price">₹500</div>
+      <a href="about.html?img=glass/glass one.jpg&name=Glass&price=500">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 8 -->
+    <div class="card">
+      <img src="patch jeans/patch jeans one.jpg" alt="">
+      <p>Baggy Jeans</p>
+      <div class="price">₹700</div>
+      <a href="about.html?img=patch jeans/patch jeans one.jpg&name=Baggy Jeans&price=700">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 9 -->
+    <div class="card">
+      <img src="t-shirt/t-shirt one.jpg" alt="">
+      <p>Patch Jeans</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=t-shirt/t-shirt one.jpg&name=Patch Jeans &price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 10 -->
+    <div class="card">
+      <img src="gurka/gurka one.jpg" alt="">
+      <p>Shoes</p>
+      <div class="price">₹600</div>
+      <a href="about.html?img=gurka/gurka one.jpg&name=Shoes&price=600">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 11 -->
+    <div class="card">
+      <img src="jogger/jogger one.jpg" alt="">
+      <p>Trend Shirt</p>
+      <div class="price">₹550</div>
+      <a href="about.html?img=jogger/jogger one.jpg&name=Trend Shirt&price=550">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 12 -->
+    <div class="card">
+      <img src="korean/korean one.jpg" alt="">
+      <p>Watch</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=korean/korean one.jpg&name=Watch&price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 13 -->
+    <div class="card">
+      <img src="ring/ring one.jpg" alt="">
+      <p>Glass</p>
+      <div class="price">₹500</div>
+      <a href="about.html?img=ring/ring one.jpg&name=Glass&price=500">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 14 -->
+    <div class="card">
+      <img src="shirt & pant/shirt & pant one.jpg" alt="">
+      <p>Baggy Jeans</p>
+      <div class="price">₹700</div>
+      <a href="about.html?img=shirt & pant/shirt & pant one.jpg&name=Baggy Jeans&price=700">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 15 -->
+    <div class="card">
+      <img src="shirt & pant/shirt & pant one.jpg" alt="">
+      <p>Patch Jeans</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=shirt & pant/shirt & pant one.jpg&name=Patch Jeans &price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 16 -->
+    <div class="card">
+      <img src="track/track one.jpg" alt="">
+      <p>Shoes</p>
+      <div class="price">₹600</div>
+      <a href="about.html?img=track/track one.jpg&name=Shoes&price=600">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 17 -->
+    <div class="card">
+      <img src="chain/chain one.jpg" alt="">
+      <p>Trend Shirt</p>
+      <div class="price">₹550</div>
+      <a href="about.html?img=chain/chain one.jpg&name=Trend Shirt&price=550">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 18 -->
+    <div class="card">
+      <img src="combo/combo one.jpg" alt="">
+      <p>Watch</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=combo/combo one.jpg&name=Watch&price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 19 -->
+    <div class="card">
+      <img src="chinos/chinos one.jpg" alt="">
+      <p>Glass</p>
+      <div class="price">₹500</div>
+      <a href="about.html?img=chinos/chinos one.jpg&name=Glass&price=500">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 20 -->
+    <div class="card">
+      <img src="baggy/baggy two.jpg" alt="">
+      <p>Baggy Jeans</p>
+      <div class="price">₹700</div>
+      <a href="about.html?img=baggy/baggy two.jpg&name=Baggy Jeans&price=700">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 21 -->
+    <div class="card">
+      <img src="patch jeans/patch jeans two.jpg" alt="">
+      <p>Patch Jeans</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=patch jeans /patch jeans two.jpg&name=Patch Jeans &price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 22 -->
+    <div class="card">
+      <img src="shoes/shoes two.jpg" alt="">
+      <p>Shoes</p>
+      <div class="price">₹600</div>
+      <a href="about.html?img=shoes/shoes two.jpg&name=Shoes&price=600">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 23 -->
+    <div class="card">
+      <img src="trend shirt/trend shirt two.jpg" alt="">
+      <p>Trend Shirt</p>
+      <div class="price">₹550</div>
+      <a href="about.html?img=trend shirt/trend shirt two.jpg&name=Trend Shirt&price=550">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 24 -->
+    <div class="card">
+      <img src="watch/watch two.jpg" alt="">
+      <p>Watch</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=watch/watch two.jpg&name=Watch&price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 25 -->
+    <div class="card">
+      <img src="glass/glass two.jpg" alt="">
+      <p>Glass</p>
+      <div class="price">₹500</div>
+      <a href="about.html?img=glass/glass two.jpg&name=Glass&price=500">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 26 -->
+    <div class="card">
+      <img src="formal/formal two.jpg" alt="">
+      <p>Baggy Jeans</p>
+      <div class="price">₹700</div>
+      <a href="about.html?img=formal/formal two.jpg&name=Baggy Jeans&price=700">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <div class="card">
+      <img src="gurka/gurka two.jpg" alt="">
+      <p>Shoes</p>
+      <div class="price">₹600</div>
+      <a href="about.html?img=gurka/gurka two.jpg&name=Shoes&price=600">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 27 -->
+    <div class="card">
+      <img src="korean/korean two.jpg" alt="">
+      <p>Patch Jeans</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=korean/korean two.jpg&name=Patch Jeans &price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 28 -->
+    <div class="card">
+      <img src="party/party two.jpg" alt="">
+      <p>Shoes</p>
+      <div class="price">₹600</div>
+      <a href="about.html?img=party/party two.jpg&name=Shoes&price=600">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 29 -->
+    <div class="card">
+      <img src="t-shirt/t-shirt two.jpg" alt="">
+      <p>Trend Shirt</p>
+      <div class="price">₹550</div>
+      <a href="about.html?img=t-shirt/t-shirt two.jpg&name=Trend Shirt&price=550">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 30 -->
+    <div class="card">
+      <img src="watch/watch one.jpg" alt="">
+      <p>Watch</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=watch/watch one.jpg&name=Watch&price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 31 -->
+    <div class="card">
+      <img src="jogger/jogger two.jpg" alt="">
+      <p>Glass</p>
+      <div class="price">₹500</div>
+      <a href="about.html?img=jogger/jogger two.jpg&name=Glass&price=500">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 32 -->
+    <div class="card">
+      <img src="ring/ring two.jpg" alt="">
+      <p>Baggy Jeans</p>
+      <div class="price">₹700</div>
+      <a href="about.html?img=ring/ring two.jpg&name=Baggy Jeans&price=700">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 33 -->
+    <div class="card">
+      <img src="patch jeans/patch jeans one.jpg" alt="">
+      <p>Patch Jeans</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=patch jeans /patch jeans  one.jpg&name=Patch Jeans &price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 34 -->
+    <div class="card">
+      <img src="shirt & pant/shirt & pant two.jpg" alt="">
+      <p>Shoes</p>
+      <div class="price">₹600</div>
+      <a href="about.html?img=shirt & pant/shirt & pant two.jpg&name=Shoes&price=600">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 35 -->
+    <div class="card">
+      <img src="track/track two.jpg" alt="">
+      <p>Trend Shirt</p>
+      <div class="price">₹550</div>
+      <a href="about.html?img=track/track two.jpg&name=Trend Shirt&price=550">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 36 -->
+    <div class="card">
+      <img src="chain/chain two.jpg" alt="">
+      <p>Watch</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=chain/chain two.jpg&name=Watch&price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 37 -->
+    <div class="card">
+      <img src="glass/glass one.jpg" alt="">
+      <p>Glass</p>
+      <div class="price">₹500</div>
+      <a href="about.html?img=glass/glass one.jpg&name=Glass&price=500">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 38 -->
+    <div class="card">
+      <img src="combo/combo two.jpg" alt="">
+      <p>Baggy Jeans</p>
+      <div class="price">₹700</div>
+      <a href="about.html?img=combo/combo two.jpg&name=Baggy Jeans&price=700">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 39 -->
+    <div class="card">
+      <img src="chinos/chinos two.jpg" alt="">
+      <p>Patch Jeans</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=chinos/chinos two.jpg&name=Patch Jeans &price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 40 -->
+    <div class="card">
+      <img src="shoes/shoes three.jpg" alt="">
+      <p>Shoes</p>
+      <div class="price">₹600</div>
+      <a href="about.html?img=shoes/shoes three.jpg&name=Shoes&price=600">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 41 -->
+    <div class="card">
+      <img src="trend shirt/trend shirt three.jpg" alt="">
+      <p>Trend Shirt</p>
+      <div class="price">₹550</div>
+      <a href="about.html?img=trend shirt/trend shirt three.jpg&name=Trend Shirt&price=550">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 42 -->
+    <div class="card">
+      <img src="watch/watch three.jpg" alt="">
+      <p>Watch</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=watch/watch three.jpg&name=Watch&price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 43 -->
+    <div class="card">
+      <img src="glass/glass three.jpg" alt="">
+      <p>Glass</p>
+      <div class="price">₹500</div>
+      <a href="about.html?img=glass/glass three.jpg&name=Glass&price=500">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 44 -->
+    <div class="card">
+      <img src="baggy/baggy three.jpg" alt="">
+      <p>Baggy Jeans</p>
+      <div class="price">₹700</div>
+      <a href="about.html?img=baggy/baggy three.jpg&name=Baggy Jeans&price=700">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 45 -->
+    <div class="card">
+      <img src="patch jeans/patch jeans three.jpg" alt="">
+      <p>Patch Jeans</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=patch jeans /patch jeans three.jpg&name=Patch Jeans &price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 46 -->
+    <div class="card">
+      <img src="formal/formal three.jpg" alt="">
+      <p>Shoes</p>
+      <div class="price">₹600</div>
+      <a href="about.html?img=formal/formal three.jpg&name=Shoes&price=600">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 47 -->
+    <div class="card">
+      <img src="party/party three.jpg" alt="">
+      <p>Trend Shirt</p>
+      <div class="price">₹550</div>
+      <a href="about.html?img=party/party three.jpg&name=Trend Shirt&price=550">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 48 -->
+    <div class="card">
+      <img src="t-shirt/t-shirt three.jpg" alt="">
+      <p>Watch</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=t-shirt/t-shirt three.jpg&name=Watch&price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 49 -->
+    <div class="card">
+      <img src="gurka/gurka three.jpg" alt="">
+      <p>Glass</p>
+      <div class="price">₹500</div>
+      <a href="about.html?img=gurka/gurka three.jpg&name=Glass&price=500">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 50 -->
+    <div class="card">
+      <img src="jogger/jogger three.jpg" alt="">
+      <p>Baggy Jeans</p>
+      <div class="price">₹700</div>
+      <a href="about.html?img=jogger/jogger three.jpg&name=Baggy Jeans&price=700">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 51 -->
+    <div class="card">
+      <img src="korean/korean three.jpg" alt="">
+      <p>Patch Jeans</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=korean/korean three.jpg&name=Patch Jeans &price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 52 -->
+    <div class="card">
+      <img src="ring/ring three.jpg" alt="">
+      <p>Shoes</p>
+      <div class="price">₹600</div>
+      <a href="about.html?img=ring/ring three.jpg&name=Shoes&price=600">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 53 -->
+    <div class="card">
+      <img src="shirt & pant/shirt & pant three.jpg" alt="">
+      <p>Trend Shirt</p>
+      <div class="price">₹550</div>
+      <a href="about.html?img=shirt & pant/shirt & pant three.jpg&name=Trend Shirt&price=550">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 54-->
+    <div class="card">
+      <img src="track/track three.jpg" alt="">
+      <p>Watch</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=track/track three.jpg&name=Watch&price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 55 -->
+    <div class="card">
+      <img src="chain/chain three.jpg" alt="">
+      <p>Glass</p>
+      <div class="price">₹500</div>
+      <a href="about.html?img=chain/chain three.jpg&name=Glass&price=500">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 56-->
+    <div class="card">
+      <img src="combo/combo three.jpg" alt="">
+      <p>Baggy Jeans</p>
+      <div class="price">₹700</div>
+      <a href="about.html?img=combo/combo three.jpg&name=Baggy Jeans&price=700">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 57 -->
+    <div class="card">
+      <img src="chinos/chinos three.jpg" alt="">
+      <p>Patch Jeans</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=chinos/chinos three.jpg&name=Patch Jeans &price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 58 -->
+    <div class="card">
+      <img src="formal/formal four.jpg" alt="">
+      <p>Shoes</p>
+      <div class="price">₹600</div>
+      <a href="about.html?img=formal/formal four.jpg&name=Shoes&price=600">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 59 -->
+    <div class="card">
+      <img src="baggy/baggy four.jpg" alt="">
+      <p>Trend Shirt</p>
+      <div class="price">₹550</div>
+      <a href="about.html?img=baggy/baggy four.jpg&name=Trend Shirt&price=550">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <!-- Product 60 -->
+    <div class="card">
+      <img src="watch/watch four.jpg" alt="">
+      <p>Watch</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=watch/watch four.jpg&name=Watch&price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <div class="card">
+      <img src="korean/korean four.jpg" alt="">
+      <p>Watch</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=korean/korean four.jpg&name=Watch&price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <div class="card">
+      <img src="ring/ring four.jpg" alt="">
+      <p>Watch</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=ring/ring four.jpg&name=Watch&price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+    <div class="card">
+      <img src="combo/combo four.jpg" alt="">
+      <p>Watch</p>
+      <div class="price">₹650</div>
+      <a href="about.html?img=combo/combo four.jpg&name=Watch&price=650">
+        <button>Buy</button>
+      </a>
+    </div>
+
+  </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+
+</html>

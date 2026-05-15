@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        body{
+            background-color:#7f1635;
+        }
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: "Supermercado One", sans-serif; */
+}
+#navbar{
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    padding: .2rem 2rem;
+    box-shadow: 5px 5px 20px rgba(0,0,0,.5);
+    background: #7f1635;
+}
+
+.navbar .navbar-brand{
+    font-size: 25px;
+    font-weight: 800;
+    color: #fff0f5 !important;
+}
+#navbarSupportedContent {
+    color: white;
+    border-bottom: 2px solid transparent;
+    display: flex;
+    gap: 10px;
+}
+#navbarSupportedContent a:hover{
+    /* border-bottom: 2px solid #fff0f5 ; */
+    text-shadow: 1px 1px 5px  #ffffff;
+}
+        .container{
+            /* border: 1px solid #000000; */
+            max-width: 400px;
+            margin-top: 20px;
+            border-radius: 20px;
+            background-color: aliceblue;
+        }
+        .one{
+            width: 80%;
+            height: 70px;
+            border: 1px solid black;
+            border-radius: 12px;
+        }
+        .two{
+            width: 80%;
+            height: 70px;
+            border: none;
+            border-radius: 12px;
+            font-size: 25px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(81, 192, 243);
+            box-shadow: 2px 2px 2px black;
+            font-weight: 500;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+        }
+        .two:hover{
+            background-color: rgb(56, 163, 250);
+            box-shadow: 4px 4px 6px black;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark" id="navbar">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Brand Dress</a>
+            </button>
+            <div id="navbarSupportedContent">
+                        <div><a class="nav-link" href="index.html">Home</a></div>
+                        <div><a class="nav-link" href="#about">About</a></div>
+                        <div><a class="nav-link" href="product.html">Products</a></div>
+                        <div><a class="nav-link" href="#contact">Contact</a></div>
+            </div>
+    </nav>
+    <center>
+    <div class="container">
+        <br>
+        <div class="one"><span id="full"></span></div>
+        <hr>
+        <br>
+        <button class="two" style="color: rgb(0, 0, 0);">Gpay</button>
+        <br>
+        <button class="two" style="color: rgb(0, 0, 0);">Phonepay</button>
+        <br>
+        <button class="two" style="color: rgb(0, 0, 0);">Card</button>
+        <br>
+        <button class="two" style="color: rgb(0, 0, 0);">Net Banking</button>
+        <br>
+    </div>
+    </center>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+
+
+
+        function updateFull(){
+            document.getElementById("ful").innerText=price;
+        }
+        updateFull()
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
